@@ -1,16 +1,42 @@
-## Hi there 👋
+Hi there 👋, I'm Anjaneyulu
 
-<!--
-**Anjaneyulu56/Anjaneyulu56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech 2nd Year Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🙋‍♂️ About Me
+
+- 🎓 Currently pursuing B.Tech 2nd Year.
+- 💻 Learning Python and Java.
+- 🧠 Practicing Data Structures and Algorithms.
+- 🚀 Interested in Software Development.
+- 📍 Hyderabad, India.
+
+🛠️ Technologies I'm Learning
+
+- Python
+- Java
+- HTML
+- CSS
+- JavaScript
+- SQL
+
+📂 My Projects
+
+- Python Programs
+- Python DSA Practice
+
+🎯 My Goals
+
+- Improve my coding skills.
+- Build real-world projects.
+- Learn new technologies.
+- Become a Software Developer.
+
+🤝 Connect With Me
+
+- GitHub: "@Anjaneyulu56" (https://github.com/Anjaneyulu56)
+
+---
+
+⭐ Thanks for visiting my profile!
